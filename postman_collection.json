@@ -1,0 +1,137 @@
+{
+  "info": {
+    "name": "Currency Converter API",
+    "description": "Flask API for converting currencies with load balancer support",
+    "version": "1.0.0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Convert Dollar to INR",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/Dollar/INR/12",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "Dollar",
+            "INR",
+            "12"
+          ]
+        },
+        "description": "Convert 12 USD to INR"
+      },
+      "response": []
+    },
+    {
+      "name": "Convert USD to INR (Code)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/USD/INR/100",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "USD",
+            "INR",
+            "100"
+          ]
+        },
+        "description": "Convert 100 USD to INR using currency codes"
+      },
+      "response": []
+    },
+    {
+      "name": "Convert EUR to USD",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/EUR/USD/50",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "EUR",
+            "USD",
+            "50"
+          ]
+        },
+        "description": "Convert 50 EUR to USD"
+      },
+      "response": []
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "health"
+          ]
+        },
+        "description": "Health check endpoint for load balancer"
+      },
+      "response": []
+    },
+    {
+      "name": "Get Supported Currencies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/currencies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "currencies"
+          ]
+        },
+        "description": "Get list of supported currencies"
+      },
+      "response": []
+    },
+    {
+      "name": "API Documentation",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            ""
+          ]
+        },
+        "description": "Get API documentation and supported endpoints"
+      },
+      "response": []
+    }
+  ]
+}
+
